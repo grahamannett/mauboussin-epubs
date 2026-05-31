@@ -1,31 +1,30 @@
-# Mauboussin / Counterpoint Global — EPUB editions
+# Mauboussin / Counterpoint Global — EPUB & Kindle editions
 
-Reflowable **EPUB** conversions of seven Michael J. Mauboussin & Dan Callahan
-research reports (Morgan Stanley · Counterpoint Global / *Consilient Observer*),
-rebuilt for comfortable reading on Kindle, phones, and e-readers.
+EPUB and AZW3 (Kindle) conversions of seven Michael J. Mauboussin and Dan
+Callahan reports from Morgan Stanley's Counterpoint Global.
 
-Each EPUB preserves the original prose, bold run-in section leads, every exhibit
-as a zoomable image with its real caption + source line, and the full Endnotes
-and References as EPUB3 popup footnotes.
+The conversions keep the prose and bold section leads, render each exhibit as a
+zoomable image with its caption and source, and turn the endnotes and references
+into popup footnotes.
 
 ## Download
 
-Grab the files from the [**Releases**](../../releases/latest) page.
+From the [Releases](../../releases/latest) page. EPUB reads on most devices; AZW3
+is for sideloading to Kindle (or send the EPUB via Send-to-Kindle).
 
-| Report | Date | Size |
-|---|---|---|
-| Who Is On the Other Side? | Jan 2026 | 3.2 MB |
-| Competitive Advantage Period | Apr 2026 | 4.1 MB |
-| Capital Allocation | Nov 2025 | 5.8 MB |
-| Measuring the Moat | Oct 2024 | 6.5 MB |
-| Probabilities and Payoffs | Feb 2025 | 3.0 MB |
-| Valuation Multiples | Apr 2024 | 2.1 MB |
-| Feedback | Mar 2022 | 1.7 MB |
+| Report | Date |
+|---|---|
+| Who Is On the Other Side? | Jan 2026 |
+| Competitive Advantage Period | Apr 2026 |
+| Capital Allocation | Nov 2025 |
+| Measuring the Moat | Oct 2024 |
+| Probabilities and Payoffs | Feb 2025 |
+| Valuation Multiples | Apr 2024 |
+| Feedback | Mar 2022 |
 
-## Source & credit
+## Source
 
-These are the freely-published reports by **Michael J. Mauboussin and Dan Callahan**
-at Morgan Stanley's Counterpoint Global. All content © Morgan Stanley; the
-original PDFs are distributed free by Counterpoint Global. These EPUBs are
-unofficial, reader-friendly conversions shared for convenience — please support
-and cite the originals.
+These are the freely-published reports by Michael J. Mauboussin and Dan Callahan
+at Morgan Stanley's Counterpoint Global. They were linked by Mauboussin from
+[this thread](https://x.com/mjmauboussin/status/2059639303353823732). All content
+© Morgan Stanley.
